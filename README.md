@@ -1,7 +1,5 @@
 # About Me 🐍
-Hello, My Name is Kzin (also go by KZ online). I Write code to make my life easier.
-
-Studying a similar branch to Computer Science, Called Practical Informatics.
+Hello, My Name is **Kzin** (also go by KZ online). Studying a similar branch to Computer Science, Called Practical Informatics.
 
 ## Known Programming Languages:
 - Java (Proficient).
@@ -30,3 +28,17 @@ I Have a problem, that if I'm not satisfied with my Code, I won't publish it.
 - **Shopping List App**, is a Java-based application that allows users to manage shopping lists. It uses SQLite for data storage, JOOQ for database interaction and leverages Lanterna for its GUI. (Written in Java, for a Project in my 3rd Semester).
 
 - **Room Lights Controller**, Using Tauri to build a App to control Govee Lights with their own API, to Control/ Change Lights settings. It uses Rust (THE CODE IS SO BAD THAT I FEEL PAIN EVERYTIME I LOOK AT IT) as Backend and a Web Stack (Vite + React + Tailwind + TS) for Frontend. Allows to Change the lights levels, Custom light presets and Controlled with either Keyboard Shortcuts or User Interface.
+
+- **Random Small apps**, I have a lot of small apps that I have created overtime, that try to easy some stuff (Java Circle Calculator for Minecraft, Color Picker for Minecraft Blocks, Market Price Checker for Warframe, Drop Table Finder for Warframe, Stats Calculator for Deadlock, Midpoint chunck calculator for Minecraft and more).
+
+- **Homelab**, I run my own Home-server, its main functionality is Streaming Music (Navidrome), Password Manager (Vaultwarden) and Cloud Storage for My pictures (Immich). 
+
+## Pet Peeves
+### **I HATE BLOAT** 
+- sometimes I ask myself "Why did these Developers add **USELESS** Feature to their Projects". IMO, I like a bare bones Software with less features, reliable and does it INTENDED JOB, than a "AI Powered Notepad" or "50 Things done by 1 Software". a Code/ Software should have a identity for itself, if I think about "How do I Convert a .pdf file into .docx file?" well, just use a PDF Converter.
+### **AI & "Vibecoding"**
+- I will not deny that I have never used AI, from what I have seen and tested, it causes more headache than solving a problem.
+   - Is it Efficient and Fast at writing code? yes.
+   - Does it write code like "Intended" it should work? ehh most of the time.
+- What I **hate** is not Understanding the Code. When I write code, I have my own quirks of Naming Convention, Structure and Comments. I write code as I understand it logically in my head, so if I try and read whatever an AI writes, it messes up my thought process. I use AI mainly to explain concepts and giving examples about topics I don't understand or need more knowledge on.
+
